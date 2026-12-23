@@ -15,4 +15,4 @@ green and red LEDs, two 220 ohm resistors.
 ## Try it
 ![Simulation](screenshot.png)
 
-[Open in Wokwi]((https://wokwi.com/projects/484192461874488321))
+[Open in Wokwi](https://wokwi.com/projects/484192461874488321)
