@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 200, "left": 0, "attrs": {} },
+    { "type": "wokwi-potentiometer", "id": "pot", "top": 40, "left": 0, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn", "top": 60, "left": 120, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "green",
+      "top": 44.4,
+      "left": 243.8,
+      "attrs": { "color": "green" }
+    },
+    { "type": "wokwi-led", "id": "red", "top": 40, "left": 300, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 130, "left": 220, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 150, "left": 300, "attrs": { "value": "220" } }
+  ],
+  "connections": [
+    [ "pot:VCC", "uno:5V", "red", [] ],
+    [ "pot:GND", "uno:GND.2", "black", [] ],
+    [ "pot:SIG", "uno:A0", "yellow", [] ],
+    [ "btn:1.l", "uno:2", "blue", [] ],
+    [ "btn:2.l", "uno:GND.3", "black", [] ],
+    [ "uno:8", "r1:1", "green", [] ],
+    [ "r1:2", "green:A", "green", [] ],
+    [ "green:C", "uno:GND.1", "black", [] ],
+    [ "uno:9", "r2:1", "red", [] ],
+    [ "r2:2", "red:A", "red", [] ],
+    [ "red:C", "uno:GND.1", "black", [] ]
+  ],
+  "dependencies": {}
+}
