@@ -13,6 +13,7 @@ Arduino Uno, potentiometer (as the sensor), push button,
 green and red LEDs, two 220 ohm resistors.
 
 ## Try it
-![Simulation](screenshot.png)
+<img width="237" height="239" alt="image" src="https://github.com/user-attachments/assets/c3ad2c70-e923-4410-90f3-21ede3aef03b" />
+
 
 [Open in Wokwi](https://wokwi.com/projects/484192461874488321)
